@@ -1,0 +1,27 @@
+{%- if page.faqs and page.faqs.size > 0 %}
+<section class="faq" aria-labelledby="faq-title">
+  <h2 class="faq__heading" id="faq-title">자주 묻는 질문</h2>
+  {%- for item in page.faqs %}
+  <details class="faq__item">
+    <summary class="faq__q">{{ item.q }}</summary>
+    <div class="faq__a"><p>{{ item.a }}</p></div>
+  </details>
+  {%- endfor %}
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in page.faqs %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor %}
+  ]
+}
+</script>
+{%- endif %}

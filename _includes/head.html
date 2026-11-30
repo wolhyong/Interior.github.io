@@ -1,0 +1,46 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="theme-color" content="#FBF7F0">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+
+{%- comment -%}
+  jekyll-seo-tag 는 site.google_site_verification 을 직접
+  <meta name="google-site-verification"> 로 출력합니다.
+  그래서 head 에서 따로 한 번 더 출력하지 않습니다(중복 방지).
+{%- endcomment -%}
+{%- seo -%}
+
+{%- if site.ga_measurement_id and site.ga_measurement_id != "" -%}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga_measurement_id }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.ga_measurement_id }}');
+</script>
+{%- endif -%}
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{%- if site.adsense_client and site.adsense_client != "" -%}
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+{%- endif -%}
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=1">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}?v=1">
+
+{%- if site.adsense_client and site.adsense_client != "" -%}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>
+{%- endif -%}
+
+{%- if page.layout == "post" -%}
+{% include schema-breadcrumb.html %}
+{%- endif -%}

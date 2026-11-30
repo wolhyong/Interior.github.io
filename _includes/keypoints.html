@@ -1,0 +1,10 @@
+{%- if page.key_points and page.key_points.size > 0 %}
+<aside class="keypoints" aria-labelledby="keypoints-title">
+  <p class="keypoints__title" id="keypoints-title">먼저 알아둘 것</p>
+  <ul class="keypoints__list">
+    {%- for point in page.key_points %}
+    <li>{{ point }}</li>
+    {%- endfor %}
+  </ul>
+</aside>
+{%- endif %}

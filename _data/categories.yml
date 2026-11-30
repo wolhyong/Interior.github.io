@@ -1,0 +1,26 @@
+# 카테고리 정의 — 내비게이션·홈·카테고리 페이지가 모두 이 파일을 읽습니다.
+# 새 카테고리를 추가하려면 여기에 한 항목을 더하고, /category/<slug>/index.html 을 하나 더 만드세요.
+
+- name: "비용·견적"
+  slug: "cost-estimate"
+  url: "/category/cost-estimate/"
+  icon: "calculator"
+  summary: "평수별 공사비, 견적서 읽는 법, 추가 비용"
+
+- name: "자재·시공"
+  slug: "materials-work"
+  url: "/category/materials-work/"
+  icon: "layers"
+  summary: "벽지·바닥재·마감재 비교와 시공 방식"
+
+- name: "전세·셀프"
+  slug: "jeonse-diy"
+  url: "/category/jeonse-diy/"
+  icon: "key"
+  summary: "원상복구, 계약서, 셀프 인테리어"
+
+- name: "수납·가전배치"
+  slug: "storage-appliances"
+  url: "/category/storage-appliances/"
+  icon: "grid"
+  summary: "수납장 치수, 가전 자리, 동선 설계"
