@@ -18,6 +18,8 @@ author:
 # ── Google 검색·분석 ──────────────────────────
 # google_site_verification: Search Console 소유권 확인 코드 (값을 넣으면 jekyll-seo-tag 가 메타태그로 한 번만 출력합니다)
 # ga_measurement_id: GA4 측정 ID (값을 넣으면 head 에서 gtag 를 로드합니다)
+google_site_verification: "6qLVvJxlCK6YUlrXPmv8B804b09exkynedu4zOR9kDc"
+ga_measurement_id: "G-XPHKG3363X"
 
 # ── Google AdSense ────────────────────────────
 # adsense_client 예: "ca-pub-1234567890123456"
