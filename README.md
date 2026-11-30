@@ -33,12 +33,14 @@ bundle exec jekyll serve
 | 항목 | 값 |
 |---|---|
 | Framework preset | Jekyll |
-| Build command | `bundle exec jekyll build` |
+| Build command | `bundle install && bundle exec jekyll build` |
 | Build output directory | `_site` |
-| 환경 변수 | `RUBY_VERSION` = `3.2` (필요할 때만) |
+| 배포 트리거 | Git 자동 연결이 끊겨 있어 **Deploy Hook** 으로 배포 (아래 운영 메모) |
 
 ## 운영 메모
 
+- **배포**: 이 프로젝트는 Cloudflare 대시보드에 "Git 계정 연결 끊김" 상태로 표시되어 main 푸시만으로는 자동 배포되지 않습니다. 푸시 후 아래 Deploy Hook 에 POST 하면 배포됩니다.
+  `curl -X POST https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/9ee68204-37c9-4ffa-b9dd-5f9d6d0e265c`
 - 글의 카테고리는 `categories: ["자재·시공"]` 처럼 **한글 표시명**을 쓰고, `_data/categories.yml` 의 `name` 과 일치해야 합니다.
 - 글 상단에 `key_points`(핵심 3줄), `faqs`(질문·답변)를 넣으면 본문과 JSON-LD 로 함께 렌더링됩니다.
 - `adsense_client` 와 `adsense_slots` 가 비어 있으면 광고 영역은 마크업 없이 사라집니다.
