@@ -1171,6 +1171,8 @@ body.nav-open .nav-toggle__close { display: inline-flex; }
   body { font-size: 16px; }
   html { scroll-padding-top: 76px; }
   .site-header__inner { min-height: 64px; }
+  /* backdrop-filter 는 fixed 자손의 기준 상자를 만들어 메뉴 패널을 가둔다. 모바일에서는 끈다. */
+  .site-header { backdrop-filter: none; background: var(--paper); }
 
   /* mobile menu: centred items on an opaque panel */
   .nav-toggle { display: inline-flex; }
