@@ -1093,6 +1093,7 @@ body.nav-open .nav-toggle__close { display: inline-flex; }
   cursor: pointer;
   box-shadow: 0 2px 10px rgba(36, 32, 27, 0.08);
 }
+.to-top[hidden] { display: none; }
 .to-top:hover { color: var(--terra); border-color: var(--terra); }
 
 /* ad --------------------------------------------------------------------- */
