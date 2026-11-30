@@ -133,6 +133,20 @@
     }
   }
 
+  /* ── 모바일 표 라벨 ───────────────────────── */
+  document.querySelectorAll(".prose table").forEach(function (table) {
+    var heads = Array.prototype.map.call(
+      table.querySelectorAll("thead th"),
+      function (th) { return th.textContent.trim(); }
+    );
+    if (!heads.length) return;
+    table.querySelectorAll("tbody tr").forEach(function (row) {
+      Array.prototype.forEach.call(row.children, function (cell, i) {
+        if (heads[i]) cell.setAttribute("data-label", heads[i]);
+      });
+    });
+  });
+
   /* ── 읽기 진행률 + 맨 위로 ─────────────────── */
   var bar = document.querySelector("[data-progress-bar]");
   var toTop = document.querySelector("[data-to-top]");
