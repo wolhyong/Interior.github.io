@@ -320,6 +320,13 @@ body.nav-open .nav-toggle__close { display: inline-flex; }
   transform: translateY(-1px);
 }
 .featured__main { padding: 34px 36px 32px; }
+/* 라벨과 카테고리 배지를 한 줄에 두고, 간격과 세로 중심을 맞춘다 */
+.featured__top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
 .featured__label {
   display: inline-flex;
   align-items: center;
@@ -330,7 +337,6 @@ body.nav-open .nav-toggle__close { display: inline-flex; }
   color: var(--terra-deep);
   text-transform: uppercase;
 }
-.featured__main .badge { margin-top: 16px; }
 .featured__title {
   margin-top: 14px;
   font-size: clamp(1.42rem, 2.3vw, 1.95rem);

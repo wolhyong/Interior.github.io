@@ -60,10 +60,12 @@ description: "도배·바닥재 자재 비교와 평수별 견적, 전세집 원
   <div class="wrapper">
     <a class="featured" href="{{ _featured.url | relative_url }}">
       <div class="featured__main">
-        <p class="featured__label">{% include icon.html name="note" size="15" %} 이번에 새로 쓴 글</p>
-        {%- assign _fcat = _featured.categories | first -%}
-        {%- assign _fmeta = site.data.categories | where: "name", _fcat | first -%}
-        <span class="badge{% if _fmeta %} badge--{{ _fmeta.slug }}{% endif %}">{{ _fcat }}</span>
+        <div class="featured__top">
+          <p class="featured__label">{% include icon.html name="note" size="15" %} 이번에 새로 쓴 글</p>
+          {%- assign _fcat = _featured.categories | first -%}
+          {%- assign _fmeta = site.data.categories | where: "name", _fcat | first -%}
+          <span class="badge{% if _fmeta %} badge--{{ _fmeta.slug }}{% endif %}">{{ _fcat }}</span>
+        </div>
         <h2 class="featured__title">{{ _featured.title }}</h2>
         <p class="featured__desc">{{ _featured.description }}</p>
         <p class="featured__meta">
