@@ -243,8 +243,11 @@ body.nav-open .nav-toggle__close { display: inline-flex; }
 .hero__accent {
   color: var(--terra-deep);
   white-space: nowrap;
-  background-image: linear-gradient(transparent 68%, rgba(174, 82, 56, 0.18) 68%);
-  padding: 0 2px;
+  text-decoration: underline;
+  text-decoration-color: rgba(174, 82, 56, 0.32);
+  text-decoration-thickness: 0.14em;
+  text-underline-offset: 0.12em;
+  text-decoration-skip-ink: none;
 }
 .hero__desc {
   margin-top: 24px;
@@ -450,7 +453,7 @@ body.nav-open .nav-toggle__close { display: inline-flex; }
 /* cards ------------------------------------------------------------------ */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 26px;
 }
 .card-grid--compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
