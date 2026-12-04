@@ -826,6 +826,9 @@ body.nav-open .nav-toggle__close { display: inline-flex; }
 .prose tbody tr:last-child td { border-bottom: 1px solid var(--line-strong); }
 .prose tbody tr:hover { background: rgba(244, 237, 226, 0.55); }
 .prose th[align="right"], .prose td[align="right"] { text-align: right; }
+/* 한국어 단어 단위 줄바꿈 — 제목과 표에서 조사·낱말이 다음 줄로 쪼개지지 않게 */
+.post-title { word-break: keep-all; overflow-wrap: break-word; }
+.prose th, .prose td { word-break: keep-all; overflow-wrap: break-word; }
 
 /* checklist */
 .prose ul.checklist { list-style: none; padding-left: 0; }
